@@ -1,5 +1,5 @@
 {
-  "Thunderstorm Jutsu": ["Uma", "Tora", "Mi"],
+  "Thunderstorm Jutsu": ["Uma", "Tora", "Mi","Fist"],
   "Tidal Wave Jutsu": ["Uma", "Mi", "Inu", "Tatsu", "Release"],
   "Magma Eruption Jutsu": ["Tora", "Tatsu", "Ne", "Tora"],
   "Sandstorm Jutsu": ["Uma", "U", "Inu", "Saru", "Tori"],
@@ -8,5 +8,7 @@
   "Earth Wall Jutsu": ["Saru", "Ne", "Tatsu", "Ushi", "Tora"],
   "Fog Concealment Jutsu": ["Tori", "Tatsu", "Mi", "Ne", "Uma"],
   "Water Strike Jutsu": ["Tora", "U", "Ne", "Tori", "Saru"],
-  "Fire Ball Jutsu": ["Tora", "Tatsu", "Mi", "Tori", "Tora"]
+  "Fire Ball Jutsu": ["Tora", "Tatsu", "Mi", "Tori", "Tora"],
+  "Magic World":["Aa"]
+
 }
